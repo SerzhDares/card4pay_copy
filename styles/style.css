@@ -391,7 +391,7 @@ body {
         background-color: transparent;
         position: relative;
         text-indent: -9999px;
-        z-index: 2;
+        z-index: 1;
         opacity: 1;
         transition: opacity 0.5s;
     }
@@ -1960,10 +1960,21 @@ body {
     text-decoration: none;
 }
 
+.doc_link:nth-child(n+2) {
+    margin-left: 10px;
+}
+
 @media (max-width: 950px) {
 
     .docs_block {
         padding: 15px 0;
+    }
+}
+
+@media (max-width: 395px) {
+
+    .doc_link {
+        text-align: center;
     }
 }
 
@@ -2014,13 +2025,19 @@ body {
     text-align: center;
 }
 
-.radio_text {
-    font-size: 13px;
+.radio_group {
+    display: flex;
+    align-items: center;
 }
 
 .radio {
 	height: 20px; 
 	width: 20px;
+    margin-right: 10px;
+}
+
+.radio_text {
+    font-size: 13px;
 }
 
 .form_hint {
@@ -2068,6 +2085,59 @@ body {
 
 .popup_open {
     display: flex;
+}
+
+@media (max-width: 530px) {
+
+    .popup {
+        max-width: 320px;
+    }
+
+    .popup_container {
+        padding: 15px 20px;
+    }
+
+    .feedback_title {
+        font-size: 24px;
+    }
+
+    .feedback_text {
+        font-size: 12px;
+    }
+
+    .popup_form-input {
+        height: 40px;
+        font-size: 12px;
+    }
+
+    .popup_cc_text {
+        font-size: 12px;
+    }
+
+    .form_hint {
+        font-size: 14px;
+    }
+
+    .radio {
+        width: 18px;
+    }
+
+    .radio_text {
+        font-size: 12px;
+    }
+
+    .popup_consult-button {
+        height: 45px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .popup_close {
+        top: -25px;
+        right: 0;
+    }
 }
 
 
