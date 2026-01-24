@@ -364,15 +364,30 @@ body {
     }
 
     .item-cards {
+        text-align: center;
+    }
+
+    .item-cards:hover .drop-down_menu {
+        display: none;
+    }
+
+    .ddm_link {
         background-image: url("../imgs/arrow_black.png");
         background-size: 10px 10px;
-        text-align: center;
+        background-position: right center;
+        background-repeat: no-repeat;
+        width: 100px;
+        display: block;
+    }
+
+    .ddm_visible {
+        display: block;
     }
 
     .drop-down_menu {
         background-color: #ECF1FC;
         position: static;
-        padding-bottom: 0;
+        padding: 20px 0 0;
     }
 
     .anchor-link {
@@ -1841,6 +1856,10 @@ body {
 
     .request_button {
         max-width: 100%;
+    }
+
+    .invisible {
+        transition: opacity 0.25s 0.1s, max-height 0.3s, padding-top 0.3s, padding-bottom 0.3s, font-size 0.1s;
     }
 }
 

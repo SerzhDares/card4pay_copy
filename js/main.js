@@ -33,6 +33,10 @@ document.querySelector(".burger_close_button").addEventListener("click", event =
     document.querySelector(".header").classList.remove("open");
 });
 
+document.querySelector(".item-cards").addEventListener('click', () => {
+    document.querySelector(".drop-down_menu").classList.toggle("ddm_visible");
+})
+
 // Popup 
 
 document.addEventListener("DOMContentLoaded", () => {
