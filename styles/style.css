@@ -133,10 +133,6 @@ body {
     font-weight: 300;
 }
 
-.item-cards:hover .drop-down_menu {
-    display: block;
-}
-
 .contacts,
 .socials {
     display: flex;
@@ -251,13 +247,19 @@ body {
 .header-services_list {
     justify-content: space-between;
     margin: 0;
-    /* width: calc(70% - 50px); */
 }
 
 .service-item {
     font-size: 14px;
     color: #fff;
     margin-left: 50px;
+}
+
+@media (min-width: 951px) {
+
+    .item-cards:hover .drop-down_menu {
+        display: block;
+    }
 }
 
 @media (max-width: 1200px) {
@@ -365,10 +367,7 @@ body {
 
     .item-cards {
         text-align: center;
-    }
-
-    .item-cards:hover .drop-down_menu {
-        display: none;
+        background-image: none;
     }
 
     .ddm_link {
